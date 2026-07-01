@@ -16,7 +16,7 @@ Phase 2: customer-facing chatbot with identity verification before disclosing ac
 Phase 3: deploy on Azure using AI Search + Azure OpenAI
 
 ## Tech stack
-[List as you build — leave placeholder for now, e.g. "Python, [vector DB TBD], [LLM TBD]"]
+Python, ChromaDB (vector store), OpenAI API, Flask
 
 ## Status
 🚧 In progress — Day 1: project structure and synthetic CRM dataset

@@ -13,3 +13,4 @@ Thumbs.db
 
 # Data (we'll decide later if synthetic data should be tracked or not)
 data/chroma_db/
+data/raw/
