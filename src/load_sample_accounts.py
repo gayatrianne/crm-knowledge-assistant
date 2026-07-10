@@ -3,7 +3,11 @@ Module:
     load_sample_accounts.py
 
 Description:
-    Generates sample customer accounts, adds them to a dictionary object, and returns the populated dictionary for further processing
+    Generates hardcoded sample customer account records 
+    and populates a list with account dictionary objects.
+    Returns the populated list for further processing.
+    Used as a fallback data source when no CSV file 
+    is available in the target environment.
 Author:
     Gayatri Anne
 
@@ -23,4 +27,4 @@ def generate_accounts():
         create_account("ACC-1004", "Ringclass Supplements", "Pharma", "APAC", "Strategic"),
         create_account("ACC-1005", "Northbridge Health", "Healthcare", "APAC", "Standard")
     ]
-    return(accounts)
+    return accounts
