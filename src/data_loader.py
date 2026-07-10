@@ -3,7 +3,8 @@ Module:
     data_loader.py
 
 Description:
-    Reads data from the CSV file identified by the provided file name or file path and returns a dictionary object containing the parsed CSV data
+    Reads data from the CSV file identified by the provided file name or file path and returns 
+    a list of dictionaries object containing the parsed CSV data
 Author:
     Gayatri Anne
 

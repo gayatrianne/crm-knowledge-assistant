@@ -5,6 +5,12 @@ Module:
 Description:
     Creates a dictionary which holds customer data as provided in the input parameters
 
+Impact if modified:
+    Changes to field names or structure will affect
+    data_loader.py, ingest.py and any downstream
+    module that reads account dictionaries
+
+
 Author:
     Gayatri Anne
 

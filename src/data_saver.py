@@ -3,7 +3,9 @@ Module:
     data_saver.py
 
 Description:
-    Receives input data as a dictionary and imports its contents into the target file identified by the supplied file name or file path
+    Receives input data as a list of dictionaries and serialises 
+    its contents into a JSON file identified by the supplied 
+    file name or file path
 Author:
     Gayatri Anne
 
