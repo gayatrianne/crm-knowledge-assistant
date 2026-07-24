@@ -14,15 +14,14 @@ This project combines my enterprise CRM experience with modern Generative AI cap
 As this is a Proof of Concept (POC), the implementation is intentionally streamlined, with all technical components running locally and the overall architecture kept to a minimum. The primary objective is to validate the end-to-end AI workflow rather than build a production-ready enterprise solution.
 
 Current Capabilities:
-Target Data: The scope is strictly limited to customer account information.
 
-Input: The AI chatbot accepts natural language queries from sales agents (e.g., searching by customer name or customer ID).
-
-Processing & Output: It searches a local data source for matching customer records and returns relevant account summaries through a conversational interface.
+- **Target Data**: The scope is strictly limited to customer account information.
+- **Input**: The AI chatbot accepts natural language queries from sales agents (e.g., searching by customer name or customer ID).
+- **Processing & Output**: It searches a local data source for matching customer records and returns relevant account summaries through a conversational interface.
 
 ## Planned future phases
-Phase 2: customer-facing chatbot with identity verification before disclosing account info
-Phase 3: deploy on Azure using AI Search + Azure OpenAI
+- **Phase 2**: customer-facing chatbot with identity verification before disclosing account info
+- **Phase 3**: deploy on Azure using AI Search + Azure OpenAI
 
 ## Tech stack
 | Component       | Technology                           |
@@ -35,16 +34,22 @@ Phase 3: deploy on Azure using AI Search + Azure OpenAI
 | AI Pattern      | Retrieval-Augmented Generation (RAG) |
 
 
-Key Design Decision: Vendor Abstraction
+### Key Design Decision: Vendor Abstraction
+
 To ensure long-term flexibility, the LLM integration is completely decoupled from the application layer behind a dedicated abstraction module.
+
+```
 [Application Layer] ──> [LLM Abstraction Module] ──> [Current LLM Provider]
                                                       │ (Swappable)
                                                       └──> [Future LLM Provider]
+```
 
-Vendor Agility: If the project transitions to a different LLM provider or an open-source, local model in the future, modifications are strictly isolated to this module.
-Architectural Stability: The core business logic remains entirely unchanged, preventing a costly, large-scale re-architecture down the road.
+- **Vendor Agility**: If the project transitions to a different LLM provider or an open-source, local model in the future, modifications are strictly isolated to this module.
+- **Architectural Stability**: The core business logic remains entirely unchanged, preventing a costly, large-scale re-architecture down the road.
 
 ## Architecture Diagram
+
+```
 Sales Agent
       │
       ▼
@@ -63,7 +68,7 @@ ChromaDB
       ▲
       │
 Customer Account Data (CSV)
-
+```
 
 ## Key Learning Outcomes
 - Enterprise RAG architecture
